@@ -1,15 +1,24 @@
 Tanggal,Ticker,Katalis
+2026-11-30,BRPT.JK,Indeks
+2026-11-30,BRMS.JK,Indeks
+2026-11-30,TOBA.JK,Joint venture
+2026-11-30,MTEL.JK,Buyback
+2026-11-30,ENRG.JK,Ekspansi
+2026-11-30,PTRO.JK,Ekspansi
+2026-11-30,MDKA.JK,Ekspansi
+2026-11-30,WIFI.JK,Ekspansi
+2026-11-30,SMIL.JK,Ekspansi
+2026-11-30,IMPC.JK,Ekspansi
+2026-11-30,SMGR.JK,Ekspansi
+2026-11-30,DSNG.JK,Ekspansi
+2026-11-30,CBDK.JK,Buyback
 2026-11-27,RGAS.JK,Kontrak
-2026-11-27,BRMS.JK,Tarif
 2026-11-27,DEWA.JK,Tarif
 2026-11-27,TPIA.JK,Tarif
-2026-11-27,BRPT.JK,Tarif
-2026-11-27,TOBA.JK,Tarif
 2026-11-27,GOTO.JK,Tarif
 2026-11-27,MYOR.JK,Tarif
 2026-11-27,HEAL.JK,Tarif
 2026-11-26,TAPG.JK,Penjualan
-2026-11-26,DSNG.JK,Penjualan
 2026-11-26,LSIP.JK,Penjualan
 2026-11-26,SMAR.JK,Penjualan
 2026-11-26,BUMI.JK,Laba
@@ -19,7 +28,6 @@ Tanggal,Ticker,Katalis
 2026-11-25,GPRA.JK,Buyback
 2026-11-24,ARCI.JK,Laba
 2026-11-24,ASGR.JK,Dividen
-2026-11-24,SMGR.JK,"Penjualan, Volume"
 2026-11-23,CDIA.JK,Buyback
 2026-11-23,TRIM.JK,Buyback
 2026-11-23,SSIA.JK,Penjualan
@@ -40,7 +48,6 @@ Tanggal,Ticker,Katalis
 2026-11-16,ASII.JK,"Indeks, Laba, Pendapatan"
 2026-11-16,BBRI.JK,Indeks
 2026-11-16,AMMN.JK,Indeks
-2026-11-16,MDKA.JK,Indeks
 2026-11-16,AALI.JK,Ekspansi
 2026-11-16,INTP.JK,"Penjualan, Volume"
 2026-11-16,SPTO.JK,Dividen
@@ -114,8 +121,6 @@ Tanggal,Ticker,Katalis
 2026-10-27,OKAS.JK,Laba
 2026-10-26,MBSS.JK,Volume
 2026-10-26,UNVR.JK,Laba
-2026-10-26,ENRG.JK,Laba
-2026-10-26,WIFI.JK,Laba
 2026-10-26,KPIG.JK,Laba
 2026-10-23,PACK.JK,Akuisisi
 2026-10-23,TSPC.JK,Dividen
@@ -159,7 +164,6 @@ Tanggal,Ticker,Katalis
 2026-09-21,HEXA.JK,Dividen
 2026-09-21,SCNP.JK,Penjualan
 2026-09-21,WIRG.JK,Indeks
-2026-09-21,IMPC.JK,Indeks
 2026-09-18,KKGI.JK,Dividen
 2026-09-18,MBTO.JK,Laba
 2026-09-18,IFII.JK,Dividen
@@ -177,9 +181,7 @@ Tanggal,Ticker,Katalis
 2026-09-01,ADHI.JK,Proyek
 2026-09-01,ADCP.JK,Proyek
 2026-08-27,ARKO.JK,Proyek
-2026-08-24,MTEL.JK,Merger
 2026-08-20,JARR.JK,Akuisisi
-2026-08-20,CBDK.JK,Buyback
 2026-08-19,PIPA.JK,Akuisisi
 2026-08-19,APEX.JK,Kontrak
 2026-08-18,BNGA.JK,Akuisisi
@@ -200,7 +202,6 @@ Tanggal,Ticker,Katalis
 2026-07-29,MGLV.JK,"Akuisisi, Penjualan"
 2026-07-28,FILM.JK,Indeks
 2026-07-27,SUNI.JK,Kontrak
-2026-07-24,PTRO.JK,Kontrak
 2026-07-24,DNET.JK,Capex
 2026-07-24,BTPN.JK,Capex
 2026-07-23,EPAC.JK,Akuisisi
@@ -232,7 +233,6 @@ Tanggal,Ticker,Katalis
 2026-06-15,JELI.JK,Dividen
 2026-06-12,MDIY.JK,Dividen
 2026-06-11,PWON.JK,Dividen
-2026-06-11,SMIL.JK,Penjualan
 2026-06-10,MTDL.JK,Dividen
 2026-06-10,PGUN.JK,Laba
 2026-06-09,GHON.JK,Dividen

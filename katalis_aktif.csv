@@ -1,6 +1,12 @@
 Tanggal,Ticker,Katalis
+2026-12-01,BBRI.JK,"Kinerja, Laba"
+2026-12-01,BBNI.JK,"Kinerja, Laba"
+2026-12-01,BBCA.JK,Laba
+2026-12-01,BRMS.JK,Volume
+2026-12-01,ADRO.JK,Dividen
+2026-12-01,BNGA.JK,Dividen
+2026-12-01,DVLA.JK,Dividen
 2026-11-30,BRPT.JK,Indeks
-2026-11-30,BRMS.JK,Indeks
 2026-11-30,TOBA.JK,Joint venture
 2026-11-30,MTEL.JK,Buyback
 2026-11-30,ENRG.JK,Ekspansi
@@ -33,7 +39,6 @@ Tanggal,Ticker,Katalis
 2026-11-23,SSIA.JK,Penjualan
 2026-11-20,EXCL.JK,Buyback
 2026-11-20,BFIN.JK,Dividen
-2026-11-20,BBCA.JK,Dividen
 2026-11-20,ELSA.JK,Buyback
 2026-11-20,PKPK.JK,"Kontrak, Penjualan"
 2026-11-19,JTPE.JK,Dividen
@@ -46,7 +51,6 @@ Tanggal,Ticker,Katalis
 2026-11-17,HRUM.JK,Buyback
 2026-11-17,TOTO.JK,Dividen
 2026-11-16,ASII.JK,"Indeks, Laba, Pendapatan"
-2026-11-16,BBRI.JK,Indeks
 2026-11-16,AMMN.JK,Indeks
 2026-11-16,AALI.JK,Ekspansi
 2026-11-16,INTP.JK,"Penjualan, Volume"
@@ -64,7 +68,6 @@ Tanggal,Ticker,Katalis
 2026-11-11,ADES.JK,Stock split
 2026-11-10,ULTJ.JK,Dividen
 2026-11-10,BRAM.JK,Pendapatan
-2026-11-09,BBNI.JK,Dividen
 2026-11-09,RAJA.JK,Akuisisi
 2026-11-09,MIDI.JK,Penjualan
 2026-11-09,AKRA.JK,Joint venture
@@ -90,7 +93,6 @@ Tanggal,Ticker,Katalis
 2026-11-02,TLKM.JK,Laba
 2026-11-02,INDF.JK,Laba
 2026-11-02,ICBP.JK,"Kinerja, Laba"
-2026-11-02,ADRO.JK,Laba
 2026-11-02,ADMR.JK,Laba
 2026-11-02,NCKL.JK,Laba
 2026-11-02,BIKE.JK,Kontrak
@@ -184,7 +186,6 @@ Tanggal,Ticker,Katalis
 2026-08-20,JARR.JK,Akuisisi
 2026-08-19,PIPA.JK,Akuisisi
 2026-08-19,APEX.JK,Kontrak
-2026-08-18,BNGA.JK,Akuisisi
 2026-08-18,DOOH.JK,Akuisisi
 2026-08-13,PNLF.JK,Indeks
 2026-08-12,OMED.JK,Pendapatan
@@ -225,7 +226,6 @@ Tanggal,Ticker,Katalis
 2026-06-29,IPCM.JK,"Dividen, Rups"
 2026-06-29,TBLA.JK,Dividen
 2026-06-26,DPUM.JK,"Laba, Pendapatan"
-2026-06-25,DVLA.JK,Dividen
 2026-06-25,SMDR.JK,Dividen
 2026-06-23,CFIN.JK,Dividen
 2026-06-18,PNBN.JK,Dividen

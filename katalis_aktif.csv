@@ -1,4 +1,8 @@
 Tanggal,Ticker,Katalis
+2026-12-07,CFIN.JK,Dividen
+2026-12-07,BSBK.JK,Dividen
+2026-12-07,NOBU.JK,Buyback
+2026-12-07,SKRN.JK,Dividen
 2026-12-04,TPIA.JK,Capex
 2026-12-04,DKFT.JK,Laba
 2026-12-04,UNVR.JK,Dividen
@@ -228,7 +232,6 @@ Tanggal,Ticker,Katalis
 2026-06-29,TBLA.JK,Dividen
 2026-06-26,DPUM.JK,"Laba, Pendapatan"
 2026-06-25,SMDR.JK,Dividen
-2026-06-23,CFIN.JK,Dividen
 2026-06-18,PNBN.JK,Dividen
 2026-06-17,CLPI.JK,Dividen
 2026-06-15,JELI.JK,Dividen
@@ -242,7 +245,6 @@ Tanggal,Ticker,Katalis
 2026-06-02,GTSI.JK,Laba
 2026-05-29,GJTL.JK,Dividen
 2026-05-29,EMTK.JK,Indeks
-2026-05-26,NOBU.JK,Capex
 2026-05-25,SOFA.JK,Proyek
 2026-05-25,DAAZ.JK,Indeks
 2026-05-25,HILL.JK,Indeks

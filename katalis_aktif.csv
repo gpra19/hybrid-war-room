@@ -1,4 +1,9 @@
 Tanggal,Ticker,Katalis
+2026-12-09,BSDE.JK,Kinerja
+2026-12-09,SMRA.JK,Kinerja
+2026-12-09,TOTL.JK,Kontrak
+2026-12-09,TOWR.JK,Dividen
+2026-12-09,BUDI.JK,Buyback
 2026-12-08,TINS.JK,Kinerja
 2026-12-08,INCO.JK,Kinerja
 2026-12-08,DEWA.JK,Kontrak
@@ -94,7 +99,6 @@ Tanggal,Ticker,Katalis
 2026-11-09,KINO.JK,Dividen
 2026-11-09,YUPI.JK,Dividen
 2026-11-06,AUTO.JK,Ekspansi
-2026-11-06,TOTL.JK,Dividen
 2026-11-06,NFCX.JK,Buyback
 2026-11-06,CSIS.JK,Akuisisi
 2026-11-06,PORT.JK,Dividen
@@ -164,7 +168,6 @@ Tanggal,Ticker,Katalis
 2026-10-02,BNII.JK,Capex
 2026-10-02,TLDN.JK,Dividen
 2026-10-01,GEMS.JK,Dividen
-2026-09-30,TOWR.JK,Buyback
 2026-09-25,SILO.JK,Akuisisi
 2026-09-25,MERK.JK,Laba
 2026-09-25,NICL.JK,Dividen

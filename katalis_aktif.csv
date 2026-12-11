@@ -1,4 +1,8 @@
 Tanggal,Ticker,Katalis
+2026-12-10,BREN.JK,Buyback
+2026-12-10,GEMS.JK,Dividen
+2026-12-10,RGAS.JK,Proyek
+2026-12-10,ADCP.JK,Proyek
 2026-12-09,BSDE.JK,Kinerja
 2026-12-09,SMRA.JK,Kinerja
 2026-12-09,TOTL.JK,Kontrak
@@ -43,7 +47,6 @@ Tanggal,Ticker,Katalis
 2026-11-30,SMGR.JK,Ekspansi
 2026-11-30,DSNG.JK,Ekspansi
 2026-11-30,CBDK.JK,Buyback
-2026-11-27,RGAS.JK,Kontrak
 2026-11-27,GOTO.JK,Tarif
 2026-11-27,MYOR.JK,Tarif
 2026-11-27,HEAL.JK,Tarif
@@ -148,7 +151,6 @@ Tanggal,Ticker,Katalis
 2026-10-21,AXIO.JK,Dividen
 2026-10-20,SCMA.JK,Dividen
 2026-10-20,MUTU.JK,Ekspansi
-2026-10-19,BREN.JK,Buyback
 2026-10-19,CUAN.JK,Buyback
 2026-10-19,DSSA.JK,Buyback
 2026-10-16,INET.JK,Subsidi
@@ -167,7 +169,6 @@ Tanggal,Ticker,Katalis
 2026-10-02,BACH.JK,Capex
 2026-10-02,BNII.JK,Capex
 2026-10-02,TLDN.JK,Dividen
-2026-10-01,GEMS.JK,Dividen
 2026-09-25,SILO.JK,Akuisisi
 2026-09-25,MERK.JK,Laba
 2026-09-25,NICL.JK,Dividen
@@ -192,7 +193,6 @@ Tanggal,Ticker,Katalis
 2026-09-04,SINI.JK,Akuisisi
 2026-09-03,BBHI.JK,Buyback
 2026-09-01,ADHI.JK,Proyek
-2026-09-01,ADCP.JK,Proyek
 2026-08-27,ARKO.JK,Proyek
 2026-08-20,JARR.JK,Akuisisi
 2026-08-19,PIPA.JK,Akuisisi

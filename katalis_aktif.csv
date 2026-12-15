@@ -1,4 +1,8 @@
 Tanggal,Ticker,Katalis
+2026-12-14,MEDC.JK,Capex
+2026-12-14,ACES.JK,Buyback
+2026-12-14,PTBA.JK,Proyek
+2026-12-14,RDTX.JK,Dividen
 2026-12-11,ASII.JK,Penjualan
 2026-12-10,BREN.JK,Buyback
 2026-12-10,GEMS.JK,Dividen
@@ -12,7 +16,6 @@ Tanggal,Ticker,Katalis
 2026-12-08,TINS.JK,Kinerja
 2026-12-08,INCO.JK,Kinerja
 2026-12-08,DEWA.JK,Kontrak
-2026-12-08,PTBA.JK,Kontrak
 2026-12-08,ERAA.JK,Buyback
 2026-12-08,SEMA.JK,"Pendapatan, Proyek"
 2026-12-08,CLEO.JK,Penjualan
@@ -73,7 +76,6 @@ Tanggal,Ticker,Katalis
 2026-11-18,DGWG.JK,Dividen
 2026-11-18,MLBI.JK,Dividen
 2026-11-18,IPCC.JK,Dividen
-2026-11-18,RDTX.JK,Stock split
 2026-11-17,INDY.JK,Proyek
 2026-11-17,HRUM.JK,Buyback
 2026-11-17,TOTO.JK,Dividen
@@ -112,7 +114,6 @@ Tanggal,Ticker,Katalis
 2026-11-03,SSMS.JK,Dividen
 2026-11-03,JPFA.JK,Laba
 2026-11-03,CPIN.JK,Laba
-2026-11-03,MEDC.JK,Dividen
 2026-11-03,BWPT.JK,Dividen
 2026-11-02,TLKM.JK,Laba
 2026-11-02,INDF.JK,Laba
@@ -204,7 +205,6 @@ Tanggal,Ticker,Katalis
 2026-08-05,IKBI.JK,Dividen
 2026-08-04,SRTG.JK,Buyback
 2026-08-04,WIKA.JK,Kontrak
-2026-08-03,ACES.JK,Laba
 2026-07-31,BBYB.JK,Laba
 2026-07-31,BIRD.JK,Laba
 2026-07-30,SMSM.JK,Dividen

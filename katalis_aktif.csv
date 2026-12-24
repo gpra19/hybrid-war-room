@@ -1,4 +1,14 @@
 Tanggal,Ticker,Katalis
+2026-12-23,TPIA.JK,Buyback
+2026-12-23,SMGR.JK,"Penjualan, Volume"
+2026-12-23,PTRO.JK,Proyek
+2026-12-23,GOTO.JK,Proyek
+2026-12-23,RATU.JK,Proyek
+2026-12-23,INKP.JK,Proyek
+2026-12-23,CUAN.JK,Proyek
+2026-12-23,BRPT.JK,Proyek
+2026-12-23,KIJA.JK,Proyek
+2026-12-23,SMIL.JK,Proyek
 2026-12-22,PKPK.JK,Stock split
 2026-12-22,ECII.JK,"Buyback, Penjualan"
 2026-12-22,OKAS.JK,"Joint venture, Kemitraan, Kontrak"
@@ -32,7 +42,6 @@ Tanggal,Ticker,Katalis
 2026-12-16,BNBR.JK,Proyek
 2026-12-16,INTP.JK,"Penjualan, Volume"
 2026-12-16,HGII.JK,Proyek
-2026-12-15,PTRO.JK,Laba
 2026-12-15,SINI.JK,Laba
 2026-12-15,PGEO.JK,Joint venture
 2026-12-15,TRIN.JK,Kemitraan
@@ -57,7 +66,6 @@ Tanggal,Ticker,Katalis
 2026-12-07,BSBK.JK,Dividen
 2026-12-07,NOBU.JK,Buyback
 2026-12-07,SKRN.JK,Dividen
-2026-12-04,TPIA.JK,Capex
 2026-12-04,DKFT.JK,Laba
 2026-12-04,UNVR.JK,Dividen
 2026-12-03,AALI.JK,Buyback
@@ -68,18 +76,14 @@ Tanggal,Ticker,Katalis
 2026-12-01,ADRO.JK,Dividen
 2026-12-01,BNGA.JK,Dividen
 2026-12-01,DVLA.JK,Dividen
-2026-11-30,BRPT.JK,Indeks
 2026-11-30,TOBA.JK,Joint venture
 2026-11-30,MTEL.JK,Buyback
 2026-11-30,ENRG.JK,Ekspansi
 2026-11-30,MDKA.JK,Ekspansi
 2026-11-30,WIFI.JK,Ekspansi
-2026-11-30,SMIL.JK,Ekspansi
 2026-11-30,IMPC.JK,Ekspansi
-2026-11-30,SMGR.JK,Ekspansi
 2026-11-30,DSNG.JK,Ekspansi
 2026-11-30,CBDK.JK,Buyback
-2026-11-27,GOTO.JK,Tarif
 2026-11-27,MYOR.JK,Tarif
 2026-11-27,HEAL.JK,Tarif
 2026-11-26,TAPG.JK,Penjualan
@@ -110,7 +114,6 @@ Tanggal,Ticker,Katalis
 2026-11-16,COIN.JK,Indeks
 2026-11-16,BUKA.JK,Indeks
 2026-11-16,MIKA.JK,Indeks
-2026-11-16,RATU.JK,Indeks
 2026-11-13,MSTI.JK,Dividen
 2026-11-13,VISI.JK,Akuisisi
 2026-11-12,KEEN.JK,"Kontrak, Penjualan"
@@ -172,7 +175,6 @@ Tanggal,Ticker,Katalis
 2026-10-21,AXIO.JK,Dividen
 2026-10-20,SCMA.JK,Dividen
 2026-10-20,MUTU.JK,Ekspansi
-2026-10-19,CUAN.JK,Buyback
 2026-10-19,DSSA.JK,Buyback
 2026-10-16,PANI.JK,Subsidi
 2026-10-16,PRDA.JK,Stock split
@@ -183,7 +185,6 @@ Tanggal,Ticker,Katalis
 2026-10-09,BUAH.JK,Dividen
 2026-10-09,GGRM.JK,Proyek
 2026-10-09,PSAB.JK,Proyek
-2026-10-09,KIJA.JK,Proyek
 2026-10-08,PLIN.JK,Dividen
 2026-10-07,REAL.JK,Akuisisi
 2026-10-02,BACH.JK,Capex

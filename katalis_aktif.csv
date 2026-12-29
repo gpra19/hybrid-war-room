@@ -1,7 +1,16 @@
 Tanggal,Ticker,Katalis
+2026-12-28,BBNI.JK,Laba
+2026-12-28,UNTR.JK,Kinerja
+2026-12-28,PTRO.JK,Indeks
+2026-12-28,TOBA.JK,Indeks
+2026-12-28,RMKE.JK,Indeks
+2026-12-28,ISAT.JK,Indeks
+2026-12-28,INET.JK,Indeks
+2026-12-28,DEWA.JK,Indeks
+2026-12-28,BKSL.JK,Indeks
+2026-12-28,BUMI.JK,Indeks
 2026-12-23,TPIA.JK,Buyback
 2026-12-23,SMGR.JK,"Penjualan, Volume"
-2026-12-23,PTRO.JK,Proyek
 2026-12-23,GOTO.JK,Proyek
 2026-12-23,RATU.JK,Proyek
 2026-12-23,INKP.JK,Proyek
@@ -13,8 +22,6 @@ Tanggal,Ticker,Katalis
 2026-12-22,ECII.JK,"Buyback, Penjualan"
 2026-12-22,OKAS.JK,"Joint venture, Kemitraan, Kontrak"
 2026-12-22,KDSI.JK,Dividen
-2026-12-21,DEWA.JK,Volume
-2026-12-21,BUMI.JK,"Kontrak, Proyek"
 2026-12-21,PTBA.JK,"Kontrak, Proyek"
 2026-12-21,COCO.JK,Akuisisi
 2026-12-21,DOID.JK,Kontrak
@@ -26,14 +33,12 @@ Tanggal,Ticker,Katalis
 2026-12-18,BMRI.JK,Dividen
 2026-12-18,BBRI.JK,Dividen
 2026-12-18,BBCA.JK,Dividen
-2026-12-18,BBNI.JK,Dividen
 2026-12-18,EMAS.JK,Kontrak
 2026-12-18,ARKO.JK,Proyek
 2026-12-17,SRTG.JK,Dividen
 2026-12-17,LPIN.JK,Dividen
 2026-12-17,GDST.JK,Dividen
 2026-12-17,TEBE.JK,"Laba, Pendapatan"
-2026-12-17,INET.JK,Akuisisi
 2026-12-17,BIKE.JK,"Capex, Ekspansi"
 2026-12-17,TOWR.JK,Buyback
 2026-12-17,GTSI.JK,Capex
@@ -76,7 +81,6 @@ Tanggal,Ticker,Katalis
 2026-12-01,ADRO.JK,Dividen
 2026-12-01,BNGA.JK,Dividen
 2026-12-01,DVLA.JK,Dividen
-2026-11-30,TOBA.JK,Joint venture
 2026-11-30,MTEL.JK,Buyback
 2026-11-30,ENRG.JK,Ekspansi
 2026-11-30,MDKA.JK,Ekspansi
@@ -91,7 +95,6 @@ Tanggal,Ticker,Katalis
 2026-11-26,SMAR.JK,Penjualan
 2026-11-26,HUMI.JK,"Capex, Ekspansi"
 2026-11-25,AADI.JK,Dividen
-2026-11-25,UNTR.JK,"Kinerja, Penjualan, Volume"
 2026-11-25,GPRA.JK,Buyback
 2026-11-24,ARCI.JK,Laba
 2026-11-24,ASGR.JK,Dividen
@@ -154,7 +157,6 @@ Tanggal,Ticker,Katalis
 2026-10-30,AVIA.JK,Dividen
 2026-10-30,TBIG.JK,Buyback
 2026-10-29,CNMA.JK,Laba
-2026-10-28,ISAT.JK,"Laba, Pendapatan"
 2026-10-28,PBID.JK,"Laba, Pendapatan"
 2026-10-28,DRMA.JK,Laba
 2026-10-27,MAPI.JK,Laba
@@ -237,7 +239,6 @@ Tanggal,Ticker,Katalis
 2026-07-17,JECX.JK,"Laba, Pendapatan"
 2026-07-15,MLPT.JK,Stock split
 2026-07-14,HRTA.JK,"Laba, Pendapatan"
-2026-07-13,RMKE.JK,Stock split
 2026-07-09,NRCA.JK,Kontrak
 2026-07-09,PRDL.JK,"Laba, Pendapatan"
 2026-07-09,TCPI.JK,Penjualan

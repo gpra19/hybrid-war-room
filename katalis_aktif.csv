@@ -1,4 +1,7 @@
 Tanggal,Ticker,Katalis
+2026-12-29,ADRO.JK,Laba
+2026-12-29,ADMR.JK,Laba
+2026-12-29,VICI.JK,Ekspansi
 2026-12-28,BBNI.JK,Laba
 2026-12-28,UNTR.JK,Kinerja
 2026-12-28,PTRO.JK,Indeks
@@ -78,7 +81,6 @@ Tanggal,Ticker,Katalis
 2026-12-02,BLES.JK,Dividen
 2026-12-02,NISP.JK,Akuisisi
 2026-12-01,BRMS.JK,Volume
-2026-12-01,ADRO.JK,Dividen
 2026-12-01,BNGA.JK,Dividen
 2026-12-01,DVLA.JK,Dividen
 2026-11-30,MTEL.JK,Buyback
@@ -148,7 +150,6 @@ Tanggal,Ticker,Katalis
 2026-11-02,TLKM.JK,Laba
 2026-11-02,INDF.JK,Laba
 2026-11-02,ICBP.JK,"Kinerja, Laba"
-2026-11-02,ADMR.JK,Laba
 2026-11-02,NCKL.JK,Laba
 2026-11-02,MBMA.JK,"Kinerja, Penjualan, Volume"
 2026-10-30,PGAS.JK,Laba
